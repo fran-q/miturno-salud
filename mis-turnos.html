@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mis turnos · MiTurno Salud</title>
+  <link rel="icon" href="img/miturno-logo.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Sharp:opsz,wght,FILL,GRAD@24,400,0..1,0&display=block">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/componentes.css">
+  <link rel="stylesheet" href="css/paginas.css">
+</head>
+<body data-pagina="mis-turnos">
+  <!-- Encabezado -->
+  <header class="header">
+    <div class="contenedor">
+      <a class="logo" href="index.html"><img src="img/miturno-logo.svg" alt="" width="36" height="36">MiTurno<span>Salud</span></a>
+      <nav class="nav" aria-label="Principal">
+        <a href="index.html">Inicio</a>
+        <a href="mis-turnos.html" aria-current="page">Mis turnos</a>
+        <a href="ayuda.html">Ayuda</a>
+        <a href="ingresar.html" data-cuenta>Ingresar</a>
+      </nav>
+      <a class="btn btn--primario btn--chico" href="buscar.html"><span class="icono" aria-hidden="true">add</span>Sacar turno</a>
+    </div>
+  </header>
+
+  <main class="contenedor pagina">
+    <!-- Título -->
+    <h1>Mis turnos</h1>
+    <p class="bajada">Hola, <strong data-campo="paciente-nombre"></strong>. Acá podés ver, reprogramar o cancelar tus turnos.</p>
+
+    <div class="columnas">
+      <section>
+        <!-- Pestañas -->
+        <div class="segmentado pestanas" role="radiogroup" aria-label="Qué turnos ver">
+          <label><input type="radio" name="pestana" id="ver-proximos" checked><span>Próximos <b data-campo="cantidad-proximos">0</b></span></label>
+          <label><input type="radio" name="pestana" id="ver-historial"><span>Historial <b data-campo="cantidad-historial">0</b></span></label>
+        </div>
+
+        <!-- Listas de turnos -->
+        <div class="lista-turnos" id="lista-proximos"></div>
+        <div class="lista-turnos" id="lista-historial"></div>
+      </section>
+
+      <!-- Cambios y cancelaciones -->
+      <aside class="lateral tarjeta">
+        <h2>Cambios y cancelaciones</h2>
+        <ul class="lista-iconos">
+          <li><span class="icono" aria-hidden="true">event_repeat</span>Reprogramá o cancelá sin costo hasta 24 h antes del turno.</li>
+          <li><span class="icono" aria-hidden="true">undo</span>Si cancelás por error, podés deshacerlo enseguida.</li>
+          <li><span class="icono" aria-hidden="true">call</span>Con menos de 24 h, llamá al (02964) 42-2042.</li>
+        </ul>
+        <a class="btn btn--secundario btn--ancho" href="ayuda.html"><span class="icono" aria-hidden="true">help</span>Ir a Ayuda</a>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Modal: cancelar turno -->
+  <div class="modal" id="modal-cancelar" popover role="dialog" aria-label="Cancelar turno">
+    <span class="icono icono-caja" aria-hidden="true">event_busy</span>
+    <h2>¿Cancelar este turno?</h2>
+    <div class="modal__turno" data-modal-turno></div>
+    <p>El horario se libera para otro paciente.</p>
+    <div class="modal__botones">
+      <button class="btn btn--secundario" type="button" popovertarget="modal-cancelar" popovertargetaction="hide">No, mantener</button>
+      <button class="btn btn--rojo" type="button" data-confirmar>Sí, cancelar turno</button>
+    </div>
+  </div>
+
+  <!-- Aviso flotante -->
+  <div class="toast" data-toast role="status" hidden>
+    <p></p>
+    <button type="button">Deshacer</button>
+  </div>
+
+  <!-- Pie de página -->
+  <footer class="footer">
+    <div class="contenedor">
+      <div class="footer__grilla">
+        <div>
+          <a class="logo" href="index.html"><img src="img/miturno-logo.svg" alt="" width="36" height="36">MiTurno<span>Salud</span></a>
+          <p>Turnos médicos online del Hospital Regional Río Grande.</p>
+        </div>
+        <div>
+          <h2>Hospital Regional Río Grande</h2>
+          <p>Florentino Ameghino 709, Río Grande, Tierra del Fuego</p>
+          <p>Turnos de lunes a viernes, de 8 a 19 h</p>
+        </div>
+        <div>
+          <h2>Contacto</h2>
+          <p><a href="tel:+542964422042">(02964) 42-2042</a></p>
+          <p><a href="mailto:turnos@miturnosalud.com.ar">turnos@miturnosalud.com.ar</a></p>
+        </div>
+      </div>
+      <p class="footer__base">© 2026 MiTurno Salud. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="js/datos.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Revisá tu turno · MiTurno Salud</title>
+  <link rel="icon" href="img/miturno-logo.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Sharp:opsz,wght,FILL,GRAD@24,400,0..1,0&display=block">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/componentes.css">
+  <link rel="stylesheet" href="css/paginas.css">
+</head>
+<body data-pagina="resumen">
+  <!-- Encabezado -->
+  <header class="header">
+    <div class="contenedor">
+      <a class="logo" href="index.html"><img src="img/miturno-logo.svg" alt="" width="36" height="36">MiTurno<span>Salud</span></a>
+      <nav class="nav" aria-label="Principal">
+        <a href="index.html">Inicio</a>
+        <a href="mis-turnos.html">Mis turnos</a>
+        <a href="ayuda.html">Ayuda</a>
+        <a href="ingresar.html" data-cuenta>Ingresar</a>
+      </nav>
+      <a class="btn btn--primario btn--chico" href="buscar.html"><span class="icono" aria-hidden="true">add</span>Sacar turno</a>
+    </div>
+  </header>
+
+  <main class="contenedor pagina">
+    <!-- Pasos de la reserva -->
+    <ol class="pasos-reserva" aria-label="Pasos de la reserva">
+      <li class="hecho"><a href="turno-horario.html">Horario</a></li>
+      <li class="hecho"><a href="turno-datos.html">Tus datos</a></li>
+      <li class="actual" aria-current="step">Revisar</li>
+      <li>Listo</li>
+    </ol>
+
+    <h1>Revisá tu turno antes de confirmar</h1>
+    <p class="bajada">Si algo no está bien, tocá "Editar" en el bloque que quieras cambiar.</p>
+
+    <div class="columnas">
+      <form>
+        <!-- Turno -->
+        <section class="panel tarjeta">
+          <div class="panel__cabecera">
+            <h2>Turno</h2>
+            <a class="btn btn--texto" href="turno-horario.html"><span class="icono" aria-hidden="true">edit</span>Editar</a>
+          </div>
+          <div class="turno-destacado">
+            <div data-hoja></div>
+            <div><strong><span data-campo="fecha"></span> · <span data-campo="hora"></span></strong><span data-campo="lugar"></span></div>
+          </div>
+          <dl class="datos-lista">
+            <div><dt>Profesional</dt><dd data-campo="profesional"></dd></div>
+            <div><dt>Especialidad</dt><dd data-campo="especialidad"></dd></div>
+            <div><dt>Dirección</dt><dd data-campo="direccion"></dd></div>
+          </dl>
+        </section>
+
+        <!-- Paciente -->
+        <section class="panel tarjeta">
+          <div class="panel__cabecera">
+            <h2>Paciente</h2>
+            <a class="btn btn--texto" href="turno-datos.html"><span class="icono" aria-hidden="true">edit</span>Editar</a>
+          </div>
+          <dl class="datos-lista">
+            <div><dt>Nombre y apellido</dt><dd data-campo="paciente-nombre"></dd></div>
+            <div><dt>DNI</dt><dd data-campo="paciente-dni"></dd></div>
+            <div><dt>Fecha de nacimiento</dt><dd data-campo="paciente-nacimiento"></dd></div>
+            <div><dt>Cobertura</dt><dd data-campo="paciente-cobertura"></dd></div>
+            <div><dt>Email</dt><dd data-campo="paciente-email"></dd></div>
+            <div><dt>Celular</dt><dd data-campo="paciente-telefono"></dd></div>
+            <div><dt>Motivo de la consulta</dt><dd data-campo="paciente-motivo"></dd></div>
+          </dl>
+        </section>
+
+        <!-- Botones del paso -->
+        <div class="acciones">
+          <a class="btn btn--secundario" href="turno-datos.html"><span class="icono" aria-hidden="true">arrow_back</span>Volver</a>
+          <button class="btn btn--texto" type="button" popovertarget="modal-salir">Cancelar reserva</button>
+          <button class="btn btn--primario" type="submit"><span class="icono" aria-hidden="true">check_circle</span>Confirmar turno</button>
+        </div>
+      </form>
+
+      <!-- Antes de tu consulta -->
+      <aside class="lateral tarjeta">
+        <h2>Antes de tu consulta</h2>
+        <ul class="lista-iconos">
+          <li><span class="icono" aria-hidden="true">schedule</span>Llegá 15 minutos antes para hacer la admisión.</li>
+          <li><span class="icono" aria-hidden="true">badge</span>Traé tu DNI y la credencial de tu cobertura.</li>
+          <li><span class="icono" aria-hidden="true">description</span>Si tenés estudios previos, traelos.</li>
+          <li><span class="icono" aria-hidden="true">event_repeat</span>Podés reprogramar o cancelar sin costo hasta 24 h antes.</li>
+        </ul>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Modal: cancelar reserva -->
+  <div class="modal" id="modal-salir" popover role="dialog" aria-label="Cancelar reserva">
+    <span class="icono icono-caja" aria-hidden="true">event_busy</span>
+    <h2>¿Cancelar la reserva?</h2>
+    <p>Todavía no confirmaste el turno. Si cancelás, se pierden el horario y tus datos.</p>
+    <div class="modal__botones">
+      <button class="btn btn--secundario" type="button" popovertarget="modal-salir" popovertargetaction="hide">Seguir reservando</button>
+      <a class="btn btn--rojo" href="index.html" data-borrar-reserva>Sí, cancelar</a>
+    </div>
+  </div>
+
+  <!-- Pie de página -->
+  <footer class="footer">
+    <div class="contenedor">
+      <div class="footer__grilla">
+        <div>
+          <a class="logo" href="index.html"><img src="img/miturno-logo.svg" alt="" width="36" height="36">MiTurno<span>Salud</span></a>
+          <p>Turnos médicos online del Hospital Regional Río Grande.</p>
+        </div>
+        <div>
+          <h2>Hospital Regional Río Grande</h2>
+          <p>Florentino Ameghino 709, Río Grande, Tierra del Fuego</p>
+          <p>Turnos de lunes a viernes, de 8 a 19 h</p>
+        </div>
+        <div>
+          <h2>Contacto</h2>
+          <p><a href="tel:+542964422042">(02964) 42-2042</a></p>
+          <p><a href="mailto:turnos@miturnosalud.com.ar">turnos@miturnosalud.com.ar</a></p>
+        </div>
+      </div>
+      <p class="footer__base">© 2026 MiTurno Salud. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="js/datos.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

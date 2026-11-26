@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ayuda · MiTurno Salud</title>
+  <link rel="icon" href="img/miturno-logo.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Sharp:opsz,wght,FILL,GRAD@24,400,0..1,0&display=block">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/componentes.css">
+  <link rel="stylesheet" href="css/paginas.css">
+</head>
+<body data-pagina="ayuda">
+  <!-- Encabezado -->
+  <header class="header">
+    <div class="contenedor">
+      <a class="logo" href="index.html"><img src="img/miturno-logo.svg" alt="" width="36" height="36">MiTurno<span>Salud</span></a>
+      <nav class="nav" aria-label="Principal">
+        <a href="index.html">Inicio</a>
+        <a href="mis-turnos.html">Mis turnos</a>
+        <a href="ayuda.html" aria-current="page">Ayuda</a>
+        <a href="ingresar.html" data-cuenta>Ingresar</a>
+      </nav>
+      <a class="btn btn--primario btn--chico" href="buscar.html"><span class="icono" aria-hidden="true">add</span>Sacar turno</a>
+    </div>
+  </header>
+
+  <main class="contenedor pagina">
+    <!-- Título y temas -->
+    <h1>¿En qué te podemos ayudar?</h1>
+    <p class="bajada">Respuestas rápidas sobre reservas, cambios, coberturas y el día de la consulta.</p>
+    <nav class="temas" aria-label="Temas de ayuda">
+      <a href="#reservas">Reservas</a>
+      <a href="#cambios">Cambios y cancelaciones</a>
+      <a href="#coberturas">Coberturas</a>
+      <a href="#consulta">El día de la consulta</a>
+    </nav>
+
+    <div class="columnas">
+      <div>
+        <!-- Reservas -->
+        <section class="ayuda-grupo tarjeta" id="reservas">
+          <h2>Reservas</h2>
+          <details class="pregunta" open>
+            <summary>¿Cómo saco un turno?</summary>
+            <ol>
+              <li>Entrá a <a href="buscar.html">Sacar turno</a> y buscá por especialidad o profesional.</li>
+              <li>Elegí el día y el horario.</li>
+              <li>Completá tus datos y revisá que todo esté bien.</li>
+              <li>Confirmá: el comprobante aparece al instante y queda en Mis turnos.</li>
+            </ol>
+          </details>
+          <details class="pregunta">
+            <summary>¿Puedo sacar un turno para otra persona?</summary>
+            <p>Sí. En "Tus datos" cargá el nombre, DNI y cobertura de quien va a atenderse.</p>
+          </details>
+          <details class="pregunta">
+            <summary>¿Por qué no veo horarios en algunos días?</summary>
+            <p>Cada profesional atiende a la mañana, a la tarde o en ambas franjas, y algunos días se completan. Esos días aparecen como "Completo".</p>
+          </details>
+        </section>
+
+        <!-- Cambios y cancelaciones -->
+        <section class="ayuda-grupo tarjeta" id="cambios">
+          <h2>Cambios y cancelaciones</h2>
+          <details class="pregunta" open>
+            <summary>¿Hasta cuándo puedo cancelar o reprogramar?</summary>
+            <p>Hasta <strong>24 horas antes</strong>, sin costo, desde <a href="mis-turnos.html">Mis turnos</a>. Con menos tiempo, llamá al (02964) 42-2042.</p>
+          </details>
+          <details class="pregunta">
+            <summary>¿Cómo reprogramo un turno?</summary>
+            <p>En Mis turnos tocá "Reprogramar", elegí el nuevo horario y confirmá. Antes de guardar te mostramos el horario anterior y el nuevo.</p>
+          </details>
+          <details class="pregunta">
+            <summary>Cancelé un turno por error, ¿qué hago?</summary>
+            <p>Apenas cancelás aparece un aviso con el botón "Deshacer". Si ya se cerró, sacá el turno de nuevo: si sigue libre, lo vas a poder elegir.</p>
+          </details>
+        </section>
+
+        <!-- Coberturas -->
+        <section class="ayuda-grupo tarjeta" id="coberturas">
+          <h2>Coberturas</h2>
+          <details class="pregunta">
+            <summary>¿Con qué coberturas atienden?</summary>
+            <p>OSEF, PAMI, OSDE, Swiss Medical y Galeno, entre otras. También podés atenderte de forma particular.</p>
+          </details>
+          <details class="pregunta">
+            <summary>¿Necesito el número de afiliado para reservar?</summary>
+            <p>No. Si no lo tenés a mano, lo completás en recepción con tu credencial.</p>
+          </details>
+        </section>
+
+        <!-- El día de la consulta -->
+        <section class="ayuda-grupo tarjeta" id="consulta">
+          <h2>El día de la consulta</h2>
+          <details class="pregunta">
+            <summary>¿Qué tengo que llevar?</summary>
+            <ul>
+              <li>Tu DNI y la credencial de tu cobertura.</li>
+              <li>El comprobante del turno, impreso o en el celular.</li>
+              <li>Estudios previos, si los tenés.</li>
+            </ul>
+          </details>
+          <details class="pregunta">
+            <summary>¿Con cuánta anticipación llego?</summary>
+            <p>15 minutos antes, para hacer la admisión.</p>
+          </details>
+          <details class="pregunta">
+            <summary>¿Dónde queda el hospital?</summary>
+            <p>Hospital Regional Río Grande: Florentino Ameghino 709, Río Grande, Tierra del Fuego. Los consultorios atienden de lunes a viernes de 8 a 19 h.</p>
+          </details>
+        </section>
+      </div>
+
+      <!-- Contacto -->
+      <aside class="lateral tarjeta">
+        <h2>¿No encontraste tu respuesta?</h2>
+        <ul class="lista-iconos">
+          <li><span class="icono" aria-hidden="true">call</span><a href="tel:+542964422042">(02964) 42-2042</a></li>
+          <li><span class="icono" aria-hidden="true">mail</span><a href="mailto:turnos@miturnosalud.com.ar">turnos@miturnosalud.com.ar</a></li>
+          <li><span class="icono" aria-hidden="true">schedule</span>Lunes a viernes de 8 a 19 h</li>
+        </ul>
+        <a class="btn btn--primario btn--ancho" href="buscar.html"><span class="icono" aria-hidden="true">add</span>Sacar un turno</a>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Pie de página -->
+  <footer class="footer">
+    <div class="contenedor">
+      <div class="footer__grilla">
+        <div>
+          <a class="logo" href="index.html"><img src="img/miturno-logo.svg" alt="" width="36" height="36">MiTurno<span>Salud</span></a>
+          <p>Turnos médicos online del Hospital Regional Río Grande.</p>
+        </div>
+        <div>
+          <h2>Hospital Regional Río Grande</h2>
+          <p>Florentino Ameghino 709, Río Grande, Tierra del Fuego</p>
+          <p>Turnos de lunes a viernes, de 8 a 19 h</p>
+        </div>
+        <div>
+          <h2>Contacto</h2>
+          <p><a href="tel:+542964422042">(02964) 42-2042</a></p>
+          <p><a href="mailto:turnos@miturnosalud.com.ar">turnos@miturnosalud.com.ar</a></p>
+        </div>
+      </div>
+      <p class="footer__base">© 2026 MiTurno Salud. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="js/datos.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

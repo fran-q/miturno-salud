@@ -1,0 +1,11 @@
+{
+  "benitez": { "nombre": "Dra. Lucía Benítez", "especialidad": "Clínica médica", "matricula": "MN 65.880", "consultorio": 4, "franjas": ["manana", "tarde"], "ocupacion": 45 },
+  "rios": { "nombre": "Dr. Martín Ríos", "especialidad": "Clínica médica", "matricula": "MN 70.115", "consultorio": 3, "franjas": ["tarde"], "ocupacion": 40 },
+  "gomez": { "nombre": "Dra. Paula Gómez", "especialidad": "Pediatría", "matricula": "MN 88.402", "consultorio": 1, "franjas": ["manana"], "ocupacion": 50 },
+  "herrera": { "nombre": "Dr. Tomás Herrera", "especialidad": "Cardiología", "matricula": "MN 59.731", "consultorio": 8, "franjas": ["manana", "tarde"], "ocupacion": 50, "diasLlenos": 10 },
+  "molina": { "nombre": "Dra. Sofía Molina", "especialidad": "Dermatología", "matricula": "MN 93.020", "consultorio": 5, "franjas": ["tarde"], "ocupacion": 60 },
+  "acosta": { "nombre": "Dr. Julián Acosta", "especialidad": "Traumatología", "matricula": "MN 77.209", "consultorio": 6, "franjas": ["tarde"], "ocupacion": 88 },
+  "paz": { "nombre": "Dra. Florencia Paz", "especialidad": "Ginecología", "matricula": "MN 81.647", "consultorio": 7, "franjas": ["manana"], "ocupacion": 45 },
+  "sosa": { "nombre": "Dra. Valeria Sosa", "especialidad": "Neumonología", "matricula": "MN 84.512", "consultorio": 2, "franjas": ["manana"], "ocupacion": 35 },
+  "ferreyra": { "nombre": "Dra. Camila Ferreyra", "especialidad": "Cirugía general", "matricula": "MN 91.334", "consultorio": 9, "franjas": ["manana", "tarde"], "ocupacion": 40 }
+}

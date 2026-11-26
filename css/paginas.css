@@ -1,0 +1,229 @@
+/* ==========================================================
+   MiTurno Salud · paginas.css
+   Estilos propios de cada pantalla
+   ========================================================== */
+
+/* ========== INICIO ========== */
+
+/* Portada */
+.hero { display: grid; gap: 2.5rem; align-items: center; padding-block: 2.5rem 3rem; }
+.hero h1 { margin-top: 1rem; }
+.hero__texto > p { margin-top: 1rem; max-width: 52ch; font-size: 1.1rem; color: var(--texto-suave); }
+.resaltado { color: var(--primario); }
+.hero__foto { position: relative; }
+.hero__foto img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: center 20%; }
+
+/* Buscador */
+.buscador { display: grid; gap: 1rem; margin-top: 1.75rem; padding: 1.25rem; }
+
+/* Secciones */
+.seccion { padding-top: 4rem; }
+
+/* Especialidades */
+.especialidades { display: grid; gap: 1rem; margin-top: 1.5rem; grid-template-columns: 1fr 1fr; }
+.especialidades a { display: grid; gap: 0.75rem; padding: 1.25rem; background: #fff; border: 1px solid var(--borde); font-weight: 700; transition: border-color 0.2s, transform 0.2s; }
+.especialidades a:hover { border-color: var(--primario); transform: translateY(-3px); }
+
+/* Cómo funciona */
+.como-funciona { display: grid; gap: 1rem; margin-top: 1.5rem; }
+.como-funciona li { padding: 1.5rem; background: #fff; border-top: 4px solid var(--primario); }
+.como-funciona h3 { margin-top: 1rem; }
+.como-funciona p { margin-top: 0.4rem; font-size: 0.95rem; color: var(--texto-suave); }
+
+/* Beneficios */
+.porque { display: grid; gap: 2rem; align-items: center; }
+.porque img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.beneficios { display: grid; gap: 1.25rem; margin-top: 1.5rem; }
+.beneficios li { display: flex; gap: 1rem; }
+.beneficios p { font-size: 0.95rem; color: var(--texto-suave); }
+
+/* Llamado a Mis turnos */
+.cta { margin-top: 4rem; padding: 3.5rem 1rem; background: var(--primario); color: #fff; text-align: center; }
+.cta p { max-width: 50ch; margin: 0.5rem auto 1.5rem; color: var(--primario-claro); }
+
+@media (max-width: 359px) {
+  .especialidades { grid-template-columns: 1fr; }
+}
+@media (min-width: 640px) {
+  .buscador { grid-template-columns: 1fr auto; align-items: end; }
+}
+@media (min-width: 768px) {
+  .especialidades { grid-template-columns: repeat(4, 1fr); }
+  .como-funciona { grid-template-columns: repeat(3, 1fr); }
+}
+@media (min-width: 960px) {
+  .hero { grid-template-columns: 1.1fr 0.9fr; padding-block: 4rem; }
+  .hero__foto img { aspect-ratio: 4 / 5; }
+  .hero__foto::before { content: ""; position: absolute; inset: 1rem -1rem -1rem 1rem; z-index: -1; background: var(--primario-claro); }
+  .porque { grid-template-columns: 1fr 1fr; gap: 4rem; }
+}
+
+/* ========== BUSCAR ========== */
+
+/* Aviso de reserva vencida y filtros */
+.pagina > .aviso { margin-top: 1rem; }
+.filtros { display: grid; gap: 1rem; margin-block: 1.5rem; padding: 1.25rem; }
+
+/* Resultados */
+.resultados__barra { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; font-weight: 700; }
+.resultados { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
+.resultado { display: flex; flex-direction: column; gap: 1rem; padding: 1.25rem; }
+.resultado__cabecera { display: flex; align-items: center; gap: 1rem; }
+.resultado__cabecera p, .resultado__franja { font-size: 0.9rem; color: var(--texto-suave); }
+.resultado__franja { display: flex; align-items: center; gap: 0.4rem; }
+.resultado .insignia { align-self: flex-start; }
+.resultado .btn { margin-top: auto; }
+
+/* Próximos horarios */
+
+@media (min-width: 960px) {
+  .filtros { grid-template-columns: 1fr 1fr 1.2fr; align-items: end; }
+}
+
+/* ========== RESERVA (horario, datos, revisar y reprogramar) ========== */
+
+/* Contenido + columna lateral */
+.columnas { display: grid; gap: 1.5rem; align-items: start; margin-top: 1.5rem; }
+.columnas > * { min-width: 0; }
+.lateral { display: grid; gap: 1rem; padding: 1.5rem; }
+.lateral h2 { font-size: 1.15rem; }
+
+/* Bloques del formulario */
+.panel { margin-bottom: 1.25rem; padding: 1.5rem; }
+.panel h2 { margin-bottom: 1rem; font-size: 1.15rem; }
+.panel__cabecera { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; }
+.panel__cabecera h2 { margin: 0; }
+
+/* Profesional elegido */
+.elegido { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; }
+.elegido__datos { flex: 1; min-width: 180px; }
+.elegido p { font-size: 0.9rem; color: var(--texto-suave); }
+.elegido h2 { margin-bottom: 0.2rem; }
+.elegido .avatar { width: 72px; height: 72px; font-size: 4rem; }
+
+/* Días */
+.dias { display: flex; gap: 0.6rem; padding-bottom: 0.5rem; overflow-x: auto; }
+.dia { flex: 0 0 80px; display: grid; justify-items: center; padding: 0.6rem 0.3rem; border: 1.5px solid var(--borde-fuerte); background: #fff; font-size: 0.8rem; }
+.dia strong { font-size: 1.5rem; line-height: 1.2; }
+.dia small { margin-top: 0.3rem; font-weight: 700; color: var(--verde); }
+.dia:hover { border-color: var(--primario); }
+.dia:has(:checked) { border-color: var(--primario); background: var(--primario); color: #fff; }
+.dia:has(:checked) small { color: var(--primario-claro); }
+.dia:has(:disabled), .dia:has(:disabled) small { background: var(--gris-fondo); color: var(--gris); cursor: not-allowed; }
+
+/* Horarios */
+.horarios__cabecera { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.75rem; margin-top: 1.5rem; }
+.horarios__cabecera h2 { margin: 0; }
+.horarios__titulo { display: flex; align-items: center; gap: 0.4rem; margin: 1.25rem 0 0.6rem; font-size: 0.95rem; color: var(--texto-suave); }
+.horarios { display: grid; gap: 0.5rem; grid-template-columns: repeat(auto-fill, minmax(76px, 1fr)); }
+.hora { display: grid; place-items: center; min-height: 44px; border: 1.5px solid var(--borde-fuerte); background: #fff; font-weight: 700; }
+.hora:hover { border-color: var(--primario); color: var(--primario); }
+.hora:has(:checked) { border-color: var(--primario); background: var(--primario); color: #fff; }
+.hora:has(:disabled) { border-style: dashed; background: var(--gris-fondo); color: var(--gris); text-decoration: line-through; cursor: not-allowed; }
+.hora--actual:has(:disabled) { border: 2px dashed var(--primario); background: var(--primario-fondo); color: var(--primario-oscuro); text-decoration: none; }
+.hora--actual::after { content: "Tu turno"; font-size: 0.7rem; }
+.dia:has(:focus-visible), .hora:has(:focus-visible) { outline: 3px solid var(--primario); outline-offset: 2px; }
+
+/* Referencias de colores */
+.leyenda { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; font-size: 0.8rem; color: var(--texto-suave); }
+.leyenda li { display: flex; align-items: center; gap: 0.4rem; }
+.muestra { width: 1rem; height: 1rem; border: 1.5px solid var(--borde-fuerte); background: #fff; }
+.muestra--elegida { border-color: var(--primario); background: var(--primario); }
+.muestra--ocupada { border-style: dashed; background: var(--gris-fondo); }
+.muestra--actual { border: 2px dashed var(--primario); background: var(--primario-fondo); }
+
+/* Resumen lateral */
+.resumen dt { margin-top: 0.6rem; font-size: 0.8rem; color: var(--texto-suave); }
+.resumen dd { font-weight: 700; }
+.pendiente { font-style: italic; font-weight: 500 !important; color: var(--gris); }
+.tachado { text-decoration: line-through; color: var(--texto-suave); }
+
+/* Antes y ahora (modal de reprogramar) */
+.comparacion { display: grid; grid-template-columns: auto 1fr; gap: 0.5rem 1rem; margin-top: 1rem; padding: 1rem; background: var(--fondo); text-align: left; }
+.comparacion dt { font-size: 0.8rem; font-weight: 700; text-transform: uppercase; color: var(--texto-suave); }
+.comparacion dd { font-weight: 700; }
+
+/* Turno con hoja de calendario */
+.turno-destacado { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.25rem; }
+.turno-destacado strong { display: block; font-size: 1.05rem; }
+.turno-destacado > div > span { font-size: 0.9rem; color: var(--texto-suave); }
+
+/* Formulario de datos */
+.formulario { display: grid; gap: 1rem; }
+form:has(option[value="particular"]:checked) .campo-afiliado { display: none; }
+
+@media (min-width: 640px) {
+  .formulario { grid-template-columns: 1fr 1fr; }
+  .formulario .ancho { grid-column: 1 / -1; }
+}
+@media (min-width: 1024px) {
+  .columnas { grid-template-columns: minmax(0, 1fr) 340px; }
+  .lateral { position: sticky; top: 6rem; }
+}
+
+/* ========== COMPROBANTE ========== */
+.exito { margin-bottom: 2rem; text-align: center; }
+.exito .icono-caja { width: 72px; height: 72px; margin: 0 auto 1rem; background: var(--verde-fondo); color: var(--verde); font-size: 2.6rem; }
+.exito p { max-width: 55ch; margin: 0.5rem auto 0; color: var(--texto-suave); }
+.ticket { max-width: 720px; margin-inline: auto; }
+.ticket__cabecera { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; padding: 1.25rem 1.5rem; border-bottom: 2px dashed var(--borde-fuerte); background: var(--primario-fondo); }
+.ticket__cabecera strong { font-size: 1.25rem; letter-spacing: 0.05em; color: var(--primario-oscuro); }
+.ticket__cuerpo { padding: 1.5rem; }
+.ticket__pie { display: flex; align-items: center; gap: 1.25rem; padding: 1.25rem 1.5rem; border-top: 2px dashed var(--borde-fuerte); font-size: 0.9rem; color: var(--texto-suave); }
+.ticket__pie strong { display: block; color: var(--texto); }
+.centrado { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; margin-top: 1.5rem; }
+.comprobante .aviso { max-width: 720px; margin: 1.5rem auto 0; }
+
+@media print {
+  .header, .footer, .pasos-reserva, .no-imprimir { display: none; }
+  .tarjeta { box-shadow: none; }
+}
+
+/* ========== MIS TURNOS ========== */
+.titulo-con-boton { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 1rem; }
+.pestanas { margin-bottom: 1rem; }
+.pestanas b { min-width: 1.5rem; padding: 0 0.3rem; background: var(--primario); color: #fff; font-size: 0.75rem; text-align: center; }
+.pestanas input:checked + span b { background: #fff; color: var(--primario); }
+main:has(#ver-proximos:checked) #lista-historial,
+main:has(#ver-historial:checked) #lista-proximos { display: none; }
+.lista-turnos { display: grid; gap: 1rem; }
+.turno { display: grid; grid-template-columns: auto 1fr; gap: 1rem 1.25rem; padding: 1.25rem; }
+.turno > .hoja { align-self: start; }
+.turno h3 { margin-top: 0.5rem; }
+.turno p { font-size: 0.9rem; color: var(--texto-suave); }
+.turno__acciones { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; padding-top: 1rem; border-top: 1px solid var(--borde); }
+.turno--pasado { background: #FBFCFD; box-shadow: none; }
+.turno--pasado .hoja span:first-child { background: var(--gris); }
+
+/* ========== AYUDA ========== */
+.temas { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.5rem; }
+.temas a { padding: 0.5rem 1rem; border: 1px solid var(--borde-fuerte); background: #fff; font-size: 0.9rem; font-weight: 700; }
+.temas a:hover { border-color: var(--primario); color: var(--primario); }
+.ayuda-grupo { margin-bottom: 1.25rem; padding: 0.5rem 1.5rem 1rem; scroll-margin-top: 7rem; }
+.ayuda-grupo h2 { padding-top: 1rem; font-size: 1.25rem; }
+.ayuda-grupo h3 { margin: 1.25rem 0 0.6rem; font-size: 0.95rem; }
+
+/* Preguntas desplegables */
+.pregunta { border-bottom: 1px solid var(--borde); }
+.pregunta:last-child { border-bottom: 0; }
+.pregunta summary { display: flex; justify-content: space-between; gap: 1rem; padding-block: 1rem; font-weight: 700; cursor: pointer; list-style: none; }
+.pregunta summary::-webkit-details-marker { display: none; }
+.pregunta summary::after { content: "+"; font-size: 1.25rem; line-height: 1; color: var(--primario); }
+.pregunta[open] summary::after { content: "–"; }
+.pregunta > :not(summary) { padding-bottom: 1rem; color: var(--texto-suave); }
+.pregunta ul, .pregunta ol { padding-left: 1.25rem; }
+.pregunta ul { list-style: disc; }
+.pregunta ol { list-style: decimal; }
+.pregunta a { color: var(--primario); font-weight: 700; text-decoration: underline; }
+
+/* Ingresar y crear cuenta */
+.acceso { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.5rem; max-width: 460px; margin-inline: auto; }
+.acceso--ancho { max-width: 760px; }
+.acceso > .panel { display: grid; gap: 1rem; margin: 0; }
+.acceso__alternativa { text-align: center; }
+.acceso__alternativa a { color: var(--primario); font-weight: 700; text-decoration: underline; }
+.prueba { border-color: var(--primario-claro); background: var(--primario-fondo); }
+.prueba h2 { margin: 0; }
+.prueba dl { display: grid; grid-template-columns: auto 1fr; gap: 0.25rem 1rem; }
+.prueba dt { color: var(--texto-suave); }
+.prueba dd { font-weight: 700; }

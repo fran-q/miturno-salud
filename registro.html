@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Crear cuenta · MiTurno Salud</title>
+  <link rel="icon" href="img/miturno-logo.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Sharp:opsz,wght,FILL,GRAD@24,400,0..1,0&display=block">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/componentes.css">
+  <link rel="stylesheet" href="css/paginas.css">
+</head>
+<body data-pagina="registro">
+  <!-- Encabezado -->
+  <header class="header">
+    <div class="contenedor">
+      <a class="logo" href="index.html"><img src="img/miturno-logo.svg" alt="" width="36" height="36">MiTurno<span>Salud</span></a>
+      <nav class="nav" aria-label="Principal">
+        <a href="index.html">Inicio</a>
+        <a href="mis-turnos.html">Mis turnos</a>
+        <a href="ayuda.html">Ayuda</a>
+        <a href="ingresar.html" data-cuenta aria-current="page">Ingresar</a>
+      </nav>
+      <a class="btn btn--primario btn--chico" href="buscar.html"><span class="icono" aria-hidden="true">add</span>Sacar turno</a>
+    </div>
+  </header>
+
+  <main class="contenedor pagina">
+    <div class="acceso acceso--ancho">
+      <div>
+        <h1>Creá tu cuenta</h1>
+        <p class="bajada">Una sola vez: después ingresás con tu DNI y tu contraseña. Los campos con * son obligatorios.</p>
+      </div>
+
+      <form>
+        <!-- Paciente -->
+        <section class="panel tarjeta">
+          <h2>Tus datos</h2>
+          <div class="formulario">
+            <label class="campo">Nombre *
+              <input name="nombre" required minlength="2" autocomplete="given-name" placeholder="Ej: Fran">
+              <small class="error">Ingresá tu nombre.</small>
+            </label>
+            <label class="campo">Apellido *
+              <input name="apellido" required minlength="2" autocomplete="family-name" placeholder="Ej: Martínez">
+              <small class="error">Ingresá tu apellido.</small>
+            </label>
+            <label class="campo">DNI *
+              <input name="dni" inputmode="numeric" required pattern="[0-9]{7,8}" maxlength="8" autocomplete="username" placeholder="Ej: 35123456">
+              <small>Solo números, sin puntos. Es tu usuario para ingresar.</small>
+              <small class="error">El DNI tiene 7 u 8 números.</small>
+            </label>
+            <label class="campo">Fecha de nacimiento *
+              <input name="nacimiento" type="date" required min="1900-01-01" autocomplete="bday">
+              <small class="error">Elegí una fecha válida (no puede ser futura).</small>
+            </label>
+          </div>
+        </section>
+
+        <!-- Contacto y cobertura -->
+        <section class="panel tarjeta">
+          <h2>Contacto y cobertura</h2>
+          <div class="formulario">
+            <label class="campo">Email *
+              <input name="email" type="email" required autocomplete="email" placeholder="nombre@correo.com">
+              <small>Te enviamos ahí los comprobantes.</small>
+              <small class="error">Revisá el email: nombre@correo.com</small>
+            </label>
+            <label class="campo">Celular *
+              <input name="telefono" type="tel" required pattern="[0-9 \(\)\+\-]{8,20}" autocomplete="tel" placeholder="2964 55-1234">
+              <small>Con código de área, sin el 0 ni el 15.</small>
+              <small class="error">Ingresá un celular válido, por ejemplo 2964 55-1234.</small>
+            </label>
+            <label class="campo">Cobertura *
+              <select name="obraSocial" required>
+                <option value="" disabled selected>Elegí una opción</option>
+                <option value="particular">Particular (sin cobertura)</option>
+                <option value="osef">OSEF</option>
+                <option value="pami">PAMI</option>
+                <option value="osde">OSDE</option>
+                <option value="swiss">Swiss Medical</option>
+                <option value="galeno">Galeno</option>
+                <option value="otra">Otra</option>
+              </select>
+              <small class="error">Elegí tu cobertura o "Particular".</small>
+            </label>
+            <label class="campo campo-afiliado">N.º de afiliado
+              <input name="afiliado" pattern="[0-9A-Za-z\/\- ]{4,20}" placeholder="Opcional">
+              <small>Figura en tu credencial.</small>
+              <small class="error">Usá entre 4 y 20 números o letras.</small>
+            </label>
+          </div>
+        </section>
+
+        <!-- Contraseña -->
+        <section class="panel tarjeta">
+          <h2>Contraseña</h2>
+          <div class="formulario">
+            <label class="campo">Contraseña *
+              <input name="clave" type="password" required minlength="6" autocomplete="new-password">
+              <small>Mínimo 6 caracteres.</small>
+              <small class="error">Usá al menos 6 caracteres.</small>
+            </label>
+            <label class="campo">Repetí la contraseña *
+              <input name="repetir" type="password" required minlength="6" autocomplete="new-password">
+              <small class="error">Repetí la misma contraseña.</small>
+            </label>
+            <label class="check ancho">
+              <input type="checkbox" data-ver-clave>
+              <span>Mostrar contraseñas</span>
+            </label>
+            <label class="check ancho">
+              <input type="checkbox" name="acepto" required>
+              <span>Acepto que mis datos se usen solo para gestionar mis turnos en el hospital. *</span>
+            </label>
+          </div>
+        </section>
+
+        <!-- Botones -->
+        <div class="acciones">
+          <a class="btn btn--secundario" href="ingresar.html" data-ingresar><span class="icono" aria-hidden="true">arrow_back</span>Ya tengo cuenta</a>
+          <button class="btn btn--primario" type="submit">Crear cuenta<span class="icono" aria-hidden="true">arrow_forward</span></button>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <!-- Pie de página -->
+  <footer class="footer">
+    <div class="contenedor">
+      <div class="footer__grilla">
+        <div>
+          <a class="logo" href="index.html"><img src="img/miturno-logo.svg" alt="" width="36" height="36">MiTurno<span>Salud</span></a>
+          <p>Turnos médicos online del Hospital Regional Río Grande.</p>
+        </div>
+        <div>
+          <h2>Hospital Regional Río Grande</h2>
+          <p>Florentino Ameghino 709, Río Grande, Tierra del Fuego</p>
+          <p>Turnos de lunes a viernes, de 8 a 19 h</p>
+        </div>
+        <div>
+          <h2>Contacto</h2>
+          <p><a href="tel:+542964422042">(02964) 42-2042</a></p>
+          <p><a href="mailto:turnos@miturnosalud.com.ar">turnos@miturnosalud.com.ar</a></p>
+        </div>
+      </div>
+      <p class="footer__base">© 2026 MiTurno Salud. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="js/datos.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

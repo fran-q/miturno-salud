@@ -1,0 +1,10 @@
+[
+  { "codigo": "TUR-3187", "dni": "30111222", "profesionalId": "benitez", "dia": 6, "hora": "10:30", "estado": "confirmado" },
+  { "codigo": "TUR-3342", "dni": "30111222", "profesionalId": "paz", "dia": 12, "hora": "09:00", "estado": "confirmado" },
+  { "codigo": "TUR-2950", "dni": "30111222", "profesionalId": "sosa", "dia": -18, "hora": "08:30", "estado": "asistido" },
+  { "codigo": "TUR-2811", "dni": "30111222", "profesionalId": "molina", "dia": -32, "hora": "16:00", "estado": "cancelado" },
+  { "codigo": "TUR-2604", "dni": "30111222", "profesionalId": "benitez", "dia": -55, "hora": "11:00", "estado": "asistido" },
+  { "codigo": "TUR-3401", "dni": "28456789", "profesionalId": "herrera", "dia": 8, "hora": "09:30", "estado": "confirmado" },
+  { "codigo": "TUR-2733", "dni": "28456789", "profesionalId": "benitez", "dia": -20, "hora": "10:00", "estado": "asistido" },
+  { "codigo": "TUR-3415", "dni": "41234567", "profesionalId": "acosta", "dia": 4, "hora": "17:30", "estado": "confirmado" }
+]

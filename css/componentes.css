@@ -1,0 +1,230 @@
+/* ==========================================================
+   MiTurno Salud · componentes.css
+   Piezas que se repiten en varias pantallas
+   ========================================================== */
+
+/* Botones */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 48px;
+  padding: 0 1.4rem;
+  border: 2px solid transparent;
+  background: none;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s, color 0.2s;
+}
+.btn--primario { background: var(--primario); color: #fff; }
+.btn--primario:hover { background: var(--primario-oscuro); }
+.btn--secundario { background: #fff; border-color: var(--borde-fuerte); color: var(--primario-oscuro); }
+.btn--secundario:hover { border-color: var(--primario); background: var(--primario-claro); }
+.btn--texto { padding-inline: 0.6rem; color: var(--primario); }
+.btn--texto:hover { background: var(--primario-claro); }
+.btn--peligro { padding-inline: 0.6rem; color: var(--rojo); }
+.btn--peligro:hover { background: #FECACA; }
+.btn--rojo { background: var(--rojo); color: #fff; }
+.btn--blanco { background: #fff; color: var(--primario-oscuro); }
+.btn--chico { min-height: 40px; padding-inline: 1rem; font-size: 0.9rem; }
+.btn--ancho { width: 100%; }
+.btn--apagado { opacity: 0.5; }
+
+/* Tarjeta */
+.tarjeta { background: #fff; border: 1px solid var(--borde); box-shadow: var(--sombra); }
+
+/* Ícono dentro de un cuadrado */
+.icono-caja {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  background: var(--primario-claro);
+  color: var(--primario);
+  font-size: 1.6rem;
+}
+
+/* Etiqueta de estado */
+.insignia {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.3rem 0.7rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+.insignia::before { content: ""; width: 0.5rem; height: 0.5rem; background: currentColor; }
+.insignia--verde { background: var(--verde-fondo); color: var(--verde); }
+.insignia--gris { background: var(--gris-fondo); color: var(--texto-suave); }
+.insignia--roja { background: var(--rojo-fondo); color: var(--rojo); }
+.insignia--marca { background: var(--primario-claro); color: var(--primario-oscuro); }
+
+/* Perfil sin foto */
+.avatar {
+  display: grid;
+  place-items: end center;
+  width: 56px;
+  height: 56px;
+  flex-shrink: 0;
+  overflow: hidden;
+  background: var(--borde-fuerte);
+  color: #fff;
+  font-size: 3rem;
+  font-variation-settings: "FILL" 1;
+}
+
+/* Hoja de calendario */
+.hoja { display: grid; width: 64px; text-align: center; background: #fff; border: 1px solid var(--borde); }
+.hoja span { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; color: var(--texto-suave); }
+.hoja span:first-child { padding: 0.15rem; background: var(--primario); color: #fff; }
+.hoja strong { font-size: 1.6rem; line-height: 1.3; }
+
+/* Aviso */
+.aviso {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  padding: 0.9rem 1rem;
+  border-left: 4px solid var(--primario);
+  background: var(--primario-fondo);
+  color: var(--primario-oscuro);
+  font-size: 0.9rem;
+}
+.aviso--alerta { border-color: var(--amarillo); background: var(--amarillo-fondo); color: #78350F; }
+
+/* Campos de formulario */
+.campo { display: grid; gap: 0.4rem; align-content: start; font-size: 0.9rem; font-weight: 700; }
+.campo legend { margin-bottom: 0.4rem; padding: 0; }
+.campo input, .campo select, .campo textarea {
+  width: 100%;
+  min-height: 48px;
+  padding: 0.7rem 0.9rem;
+  border: 1.5px solid var(--borde-fuerte);
+  background: #fff;
+  font-size: 1rem;
+  font-weight: 500;
+}
+.campo textarea { min-height: 100px; resize: vertical; }
+.campo input:focus, .campo select:focus, .campo textarea:focus { border-color: var(--primario); }
+.campo small { font-weight: 500; color: var(--texto-suave); }
+.campo .error { display: none; color: var(--rojo); }
+.campo :user-invalid { border-color: var(--rojo); background: var(--rojo-fondo); }
+.campo :user-invalid ~ .error { display: block; }
+
+/* Casilla de verificación */
+.check { display: flex; align-items: flex-start; gap: 0.6rem; font-size: 0.9rem; }
+.check input { width: 1.2rem; height: 1.2rem; margin-top: 0.15rem; flex-shrink: 0; accent-color: var(--primario); }
+.check a { color: var(--primario); font-weight: 700; text-decoration: underline; }
+
+/* Opciones con radio oculto (segmentado, días y horarios) */
+.segmentado label, .dia, .hora { position: relative; cursor: pointer; }
+.segmentado input, .dia input, .hora input { position: absolute; opacity: 0; pointer-events: none; }
+
+/* Selector segmentado */
+.segmentado { display: flex; gap: 0.25rem; padding: 0.25rem; background: var(--borde); }
+.segmentado label { flex: 1; }
+.segmentado span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  min-height: 40px;
+  padding: 0 0.75rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--texto-suave);
+}
+.segmentado span:hover { background: var(--primario-claro); color: var(--primario-oscuro); }
+.segmentado input:checked + span { background: var(--primario); color: #fff; }
+.segmentado input:focus-visible + span { outline: 3px solid var(--primario); }
+
+/* Pasos de la reserva */
+.pasos-reserva { display: flex; gap: 0.5rem; margin-bottom: 2rem; counter-reset: paso; }
+.pasos-reserva li {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  padding-top: 0.6rem;
+  border-top: 4px solid var(--borde);
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--gris);
+  counter-increment: paso;
+}
+.pasos-reserva li::before {
+  content: counter(paso);
+  display: grid;
+  place-items: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  background: var(--borde);
+  color: var(--texto-suave);
+}
+.pasos-reserva .hecho, .pasos-reserva .actual { border-color: var(--primario); color: var(--primario-oscuro); }
+.pasos-reserva .hecho::before { content: "✓"; background: var(--primario); color: #fff; }
+.pasos-reserva .actual::before { background: var(--primario); color: #fff; }
+.pasos-reserva a:hover { text-decoration: underline; }
+
+/* Botones de cada paso */
+.acciones { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.5rem; }
+.acciones > :last-child { margin-left: auto; }
+
+@media (max-width: 639px) {
+  .acciones > :last-child { order: -1; width: 100%; }
+}
+
+/* Ventana modal */
+.modal {
+  inset: 0;
+  width: min(100% - 2rem, 440px);
+  height: fit-content;
+  margin: auto;
+  padding: 2rem 1.5rem;
+  border: 0;
+  box-shadow: 0 25px 60px rgba(15, 23, 42, 0.3);
+  text-align: center;
+}
+.modal::backdrop { background: rgba(15, 23, 42, 0.55); }
+.modal .icono-caja { margin: 0 auto 1rem; background: var(--rojo-fondo); color: var(--rojo); }
+.modal .modal__icono--marca { background: var(--primario-claro); color: var(--primario); }
+.modal > p { margin-top: 0.5rem; color: var(--texto-suave); }
+.modal__turno { display: flex; align-items: center; gap: 1rem; margin-top: 1rem; padding: 1rem; background: var(--fondo); text-align: left; }
+.modal__botones { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; margin-top: 1.5rem; }
+
+/* Aviso flotante */
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 1.5rem;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  width: max-content;
+  max-width: calc(100% - 2rem);
+  padding: 0.9rem 1.2rem;
+  transform: translateX(-50%);
+  background: var(--texto);
+  color: #fff;
+  box-shadow: var(--sombra);
+}
+.toast button { border: 0; background: none; color: var(--primario-claro); font-weight: 800; cursor: pointer; }
+
+/* Estado vacío */
+.vacio { display: grid; justify-items: center; gap: 1rem; padding: 3rem 1.5rem; text-align: center; }
+.vacio p { color: var(--texto-suave); }
+
+/* Lista con íconos */
+.lista-iconos { display: grid; gap: 0.75rem; font-size: 0.9rem; }
+.lista-iconos li { display: flex; gap: 0.6rem; }
+.lista-iconos .icono { color: var(--primario); }
+
+/* Lista de datos (dt / dd) */
+.datos-lista { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+.datos-lista dt { font-size: 0.8rem; color: var(--texto-suave); }
+.datos-lista dd { font-weight: 700; overflow-wrap: anywhere; }

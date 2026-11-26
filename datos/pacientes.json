@@ -1,0 +1,5 @@
+[
+  { "dni": "30111222", "clave": "salud2026", "nombre": "Fran", "apellido": "Quiroga", "nacimiento": "1984-03-15", "email": "fran.quiroga@correo.com", "telefono": "2964 55-0101", "obraSocial": "osef", "afiliado": "30111222-01" },
+  { "dni": "28456789", "clave": "torres2026", "nombre": "Laura", "apellido": "Torres", "nacimiento": "1981-09-02", "email": "laura.torres@correo.com", "telefono": "2964 55-0202", "obraSocial": "pami", "afiliado": "150284567800" },
+  { "dni": "41234567", "clave": "matias2026", "nombre": "Matías", "apellido": "Sánchez", "nacimiento": "1998-11-27", "email": "matias.sanchez@correo.com", "telefono": "2964 55-0303", "obraSocial": "particular", "afiliado": "" }
+]

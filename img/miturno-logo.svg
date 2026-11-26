@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <!-- Calendario -->
+  <rect x="3" y="7" width="42" height="38" fill="#0F766E"/>
+  <!-- Anillos -->
+  <rect x="12" y="2" width="6" height="11" fill="#134E4A"/>
+  <rect x="30" y="2" width="6" height="11" fill="#134E4A"/>
+  <!-- Cruz médica -->
+  <rect x="20.5" y="16.5" width="7" height="21" fill="#FFFFFF"/>
+  <rect x="13.5" y="23.5" width="21" height="7" fill="#FFFFFF"/>
+</svg>

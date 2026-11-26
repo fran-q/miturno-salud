@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MiTurno Salud · Turnos médicos online</title>
+  <link rel="icon" href="img/miturno-logo.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Sharp:opsz,wght,FILL,GRAD@24,400,0..1,0&display=block">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/componentes.css">
+  <link rel="stylesheet" href="css/paginas.css">
+</head>
+<body data-pagina="inicio">
+  <!-- Encabezado -->
+  <header class="header">
+    <div class="contenedor">
+      <a class="logo" href="index.html"><img src="img/miturno-logo.svg" alt="" width="36" height="36">MiTurno<span>Salud</span></a>
+      <nav class="nav" aria-label="Principal">
+        <a href="index.html" aria-current="page">Inicio</a>
+        <a href="mis-turnos.html">Mis turnos</a>
+        <a href="ayuda.html">Ayuda</a>
+        <a href="ingresar.html" data-cuenta>Ingresar</a>
+      </nav>
+      <a class="btn btn--primario btn--chico" href="buscar.html"><span class="icono" aria-hidden="true">add</span>Sacar turno</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Portada -->
+    <section class="hero contenedor">
+      <div class="hero__texto">
+        <span class="insignia insignia--verde">Turnos disponibles esta semana</span>
+        <h1>Tu turno médico, <span class="resaltado">en minutos</span> y sin llamadas.</h1>
+        <p>Turnos online del Hospital Regional Río Grande. Elegí especialidad, profesional y horario: te confirmamos al instante.</p>
+
+        <!-- Buscador -->
+        <form class="buscador tarjeta" action="buscar.html">
+          <label class="campo">Especialidad
+            <select name="especialidad">
+              <option value="">Todas</option>
+              <option value="clinica-medica">Clínica médica</option>
+              <option value="pediatria">Pediatría</option>
+              <option value="cardiologia">Cardiología</option>
+              <option value="dermatologia">Dermatología</option>
+              <option value="traumatologia">Traumatología</option>
+              <option value="ginecologia">Ginecología</option>
+              <option value="neumonologia">Neumonología</option>
+              <option value="cirugia-general">Cirugía general</option>
+            </select>
+          </label>
+          <button class="btn btn--primario" type="submit"><span class="icono" aria-hidden="true">search</span>Buscar turnos</button>
+        </form>
+      </div>
+
+      <!-- Foto -->
+      <div class="hero__foto">
+        <img src="img/hero-doctora.jpg" alt="Médica sonriente con guardapolvo y estetoscopio" width="1600" height="1067">
+      </div>
+    </section>
+
+    <!-- Especialidades -->
+    <section class="seccion contenedor" id="especialidades">
+      <h2>¿Qué tipo de consulta necesitás?</h2>
+      <p class="bajada">Elegí una especialidad y te mostramos los profesionales con turnos.</p>
+      <div class="especialidades">
+        <a href="buscar.html?especialidad=clinica-medica"><span class="icono icono-caja" aria-hidden="true">stethoscope</span>Clínica médica</a>
+        <a href="buscar.html?especialidad=pediatria"><span class="icono icono-caja" aria-hidden="true">child_care</span>Pediatría</a>
+        <a href="buscar.html?especialidad=cardiologia"><span class="icono icono-caja" aria-hidden="true">cardiology</span>Cardiología</a>
+        <a href="buscar.html?especialidad=dermatologia"><span class="icono icono-caja" aria-hidden="true">dermatology</span>Dermatología</a>
+        <a href="buscar.html?especialidad=traumatologia"><span class="icono icono-caja" aria-hidden="true">orthopedics</span>Traumatología</a>
+        <a href="buscar.html?especialidad=ginecologia"><span class="icono icono-caja" aria-hidden="true">gynecology</span>Ginecología</a>
+        <a href="buscar.html?especialidad=neumonologia"><span class="icono icono-caja" aria-hidden="true">pulmonology</span>Neumonología</a>
+        <a href="buscar.html?especialidad=cirugia-general"><span class="icono icono-caja" aria-hidden="true">healing</span>Cirugía general</a>
+      </div>
+    </section>
+
+    <!-- Cómo funciona -->
+    <section class="seccion contenedor">
+      <h2>Tu turno en 3 pasos</h2>
+      <ol class="como-funciona">
+        <li>
+          <span class="icono icono-caja" aria-hidden="true">person_search</span>
+          <h3>1. Buscá</h3>
+          <p>Elegí especialidad, profesional y la franja horaria que te quede cómoda.</p>
+        </li>
+        <li>
+          <span class="icono icono-caja" aria-hidden="true">event_available</span>
+          <h3>2. Reservá</h3>
+          <p>Mirá los horarios libres de cada día y elegí el que prefieras.</p>
+        </li>
+        <li>
+          <span class="icono icono-caja" aria-hidden="true">confirmation_number</span>
+          <h3>3. Listo</h3>
+          <p>Recibís el comprobante al instante y lo encontrás siempre en Mis turnos.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Beneficios -->
+    <section class="seccion contenedor porque">
+      <img src="img/estetoscopio.jpg" alt="Médica sosteniendo un estetoscopio" width="1400" height="933" loading="lazy">
+      <div>
+        <h2>Pensado para que cuidarte sea más simple</h2>
+        <ul class="beneficios">
+          <li>
+            <span class="icono icono-caja" aria-hidden="true">notifications_active</span>
+            <div><h3>Recordatorios</h3><p>Te avisamos por email un día antes de tu consulta.</p></div>
+          </li>
+          <li>
+            <span class="icono icono-caja" aria-hidden="true">event_repeat</span>
+            <div><h3>Cambios online</h3><p>Reprogramá o cancelá en segundos desde Mis turnos.</p></div>
+          </li>
+          <li>
+            <span class="icono icono-caja" aria-hidden="true">receipt_long</span>
+            <div><h3>Comprobante digital</h3><p>Guardalo o imprimilo para mostrarlo en recepción.</p></div>
+          </li>
+          <li>
+            <span class="icono icono-caja" aria-hidden="true">health_and_safety</span>
+            <div><h3>Tu cobertura</h3><p>Atendemos OSEF, PAMI, prepagas y pacientes particulares.</p></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Llamado a Mis turnos -->
+    <section class="cta">
+      <h2>¿Ya tenés un turno reservado?</h2>
+      <p>Consultalo, reprogramalo o cancelalo cuando quieras.</p>
+      <a class="btn btn--blanco" href="mis-turnos.html"><span class="icono" aria-hidden="true">event_note</span>Ir a Mis turnos</a>
+    </section>
+  </main>
+
+  <!-- Pie de página -->
+  <footer class="footer">
+    <div class="contenedor">
+      <div class="footer__grilla">
+        <div>
+          <a class="logo" href="index.html"><img src="img/miturno-logo.svg" alt="" width="36" height="36">MiTurno<span>Salud</span></a>
+          <p>Turnos médicos online del Hospital Regional Río Grande.</p>
+        </div>
+        <div>
+          <h2>Hospital Regional Río Grande</h2>
+          <p>Florentino Ameghino 709, Río Grande, Tierra del Fuego</p>
+          <p>Turnos de lunes a viernes, de 8 a 19 h</p>
+        </div>
+        <div>
+          <h2>Contacto</h2>
+          <p><a href="tel:+542964422042">(02964) 42-2042</a></p>
+          <p><a href="mailto:turnos@miturnosalud.com.ar">turnos@miturnosalud.com.ar</a></p>
+        </div>
+      </div>
+      <p class="footer__base">© 2026 MiTurno Salud. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="js/datos.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+{
+  "sede": {
+    "nombre": "Hospital Regional Río Grande",
+    "direccion": "Florentino Ameghino 709, Río Grande, Tierra del Fuego",
+    "telefono": "(02964) 42-2042"
+  },
+  "franjas": {
+    "manana": {
+      "nombre": "Mañana",
+      "icono": "wb_sunny",
+      "horas": ["08:00", "08:30", "09:00", "09:30", "10:00", "10:30", "11:00", "11:30", "12:00", "12:30"]
+    },
+    "tarde": {
+      "nombre": "Tarde",
+      "icono": "wb_twilight",
+      "horas": ["14:00", "14:30", "15:00", "15:30", "16:00", "16:30", "17:00", "17:30", "18:00", "18:30"]
+    }
+  },
+  "coberturas": {
+    "particular": "Particular (sin cobertura)",
+    "osef": "OSEF",
+    "pami": "PAMI",
+    "osde": "OSDE",
+    "swiss": "Swiss Medical",
+    "galeno": "Galeno",
+    "otra": "Otra"
+  }
+}
