@@ -2,6 +2,8 @@
 
 Turnos médicos online del **Hospital Regional Río Grande**. Buscás un profesional, elegís día y horario, y gestionás tus turnos desde el celular o la computadora.
 
+**Ver la app:** https://fran-q.github.io/miturno-salud/
+
 ## Qué se puede hacer
 
 - **Buscar profesionales** por nombre, especialidad o franja horaria (mañana o tarde), y ver quién tiene turnos disponibles.
